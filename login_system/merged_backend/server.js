@@ -12,7 +12,9 @@ const app = express();
 const allowedOrigins = [
   "https://irpunjabijutti.com",
   "https://www.irpunjabijutti.com",
-  "https://owner.irpunjabijutti.com"
+  "https://owner.irpunjabijutti.com",
+  "http://127.0.0.1:5500",
+  "http://localhost:5500"
 ];
 
 app.use(cors({
